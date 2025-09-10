@@ -7,8 +7,8 @@
 
 # TODO: Convert these JavaScript console.log statements to Python print statements
 # JavaScript: console.log("Hello, World!");
-# Python: 
-
+# Python:
+print("Hello, World!")
 
 # JavaScript: console.log("Welcome to programming!");
 # Python: 
@@ -17,7 +17,7 @@
 # TODO: Convert this JavaScript output with multiple items
 # JavaScript: console.log("Name:", "Alex", "Age:", 16);
 # Python: 
-
+print('Name:',"Alex","Age:",16)
 
 # ========================================
 # PART 2: String Concatenation Practice
@@ -27,18 +27,23 @@ your_name = "Nicholas"  # TODO: Change this to your actual name
 
 # TODO: Convert these JavaScript concatenation methods to Python
 
-# JavaScript: console.log("Hello" + name);
-# Python: 
+# JavaScript: console.log("Hello" + your_name);
+# Python:
+print("Hello" + your_name)
 
+# print("I am in grade" + grade) cant concat str + int 
+grade = 10
+print("I am in grade", + grade)
 
 # JavaScript: console.log("Hello" + " " + name);
 # Python: 
-
+print("Hello" + " " + your_name)
 
 # TODO: Convert this JavaScript template literal to Python f-string
 # JavaScript: console.log(`Hello ${name}!`);
 # Python: 
-
+print(f"Hello {your_name}")
+print(f"{your_name} will be {grade + 1} next year")
 
 # TODO: Use Python's unique comma feature (no JS equivalent!)
 # Print "Hello" and your_name with automatic spacing
@@ -52,10 +57,9 @@ your_name = "Nicholas"  # TODO: Change this to your actual name
 
 # JavaScript: console.log("*".repeat(20));
 # Python: 
-
+print('=' * 40)
 
 # JavaScript: console.log("Hi! ".repeat(3));
-# Python: 
 
 
 # TODO: Create a border pattern (much easier in Python!)
@@ -71,7 +75,7 @@ your_name = "Nicholas"  # TODO: Change this to your actual name
 
 # JavaScript: console.log('She said "Good morning!"');
 # Python: 
-
+print('She said "Good morning!"')
 
 # JavaScript: console.log("It's a beautiful day!");
 # Python: 
